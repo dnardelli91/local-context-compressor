@@ -1,0 +1,2 @@
+[console_scripts]
+compress = compressor.__main__:main

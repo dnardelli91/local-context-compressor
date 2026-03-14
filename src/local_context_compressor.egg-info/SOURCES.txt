@@ -1,0 +1,10 @@
+README.md
+pyproject.toml
+src/compressor/__init__.py
+src/compressor/__main__.py
+src/compressor/compressor.py
+src/local_context_compressor.egg-info/PKG-INFO
+src/local_context_compressor.egg-info/SOURCES.txt
+src/local_context_compressor.egg-info/dependency_links.txt
+src/local_context_compressor.egg-info/entry_points.txt
+src/local_context_compressor.egg-info/top_level.txt
